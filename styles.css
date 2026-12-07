@@ -736,3 +736,7 @@ button,select,input,textarea{font-family:inherit}
 .rv .who{margin-top:22px;padding-top:18px;border-top:1.5px dashed var(--line);gap:14px}
 .rv .av{width:46px;height:46px;font-size:18px}
 .rv .who b{font-size:16px;margin-bottom:2px}
+
+/* Новогодний логотип. После праздников удалить всё ниже этой строки. */
+.logo img{height:50px}
+@media (max-width:639px){.logo img{height:44px}}
